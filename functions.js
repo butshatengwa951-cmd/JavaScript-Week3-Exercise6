@@ -23,3 +23,13 @@ let addition = add(5,10);
 console.log(greeting);
 
 console.log(addition);
+
+//Each member's role:
+//Butsha Tengwa created a function called greet that takes a name parameter and
+//Made the greet function return "Hello, [name]!"
+
+//Rushin Presence created a function called add that takes two parameters and
+//Made the add function return the sum of both parameters
+
+//Likona Mkhatshana called both functions and stored their results in variables and 
+//printed the results to the console 
